@@ -1,6 +1,6 @@
 <img src="media/app-icon.png" width="82" alt="">
 
-# Perfomance Studio Engine
+# Performance Studio Engine
 
 Make several cuts of a video from one timeline. Replace text already in the picture, change the opening shot, or dub a version for a different audience.
 

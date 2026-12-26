@@ -24,13 +24,13 @@ Drag through the face to move the particles. Tilt a phone to look around them. T
 
 [Run the browser demo locally](https://github.com/edwin0912-00/DriftPortrait#run-it) · [See the audio setup](https://github.com/edwin0912-00/DriftPortrait#sound) · [Browse six studies](https://github.com/edwin0912-00/DriftPortrait/blob/main/docs/use-cases.md)
 
-### [Perfomance Studio Engine](https://github.com/edwin0912-00/studio-projects/blob/main/Perfomance-Studio-Engine.md)
+### [Performance Studio Engine](https://github.com/edwin0912-00/studio-projects/blob/main/Performance-Studio-Engine.md)
 
-<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Perfomance-Studio-Engine.md"><img width="31%" src="media/demo-neural-erase.gif" alt="Erase text in motion"></a>
-<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Perfomance-Studio-Engine.md"><img width="31%" src="media/demo-hook-plate-look.gif" alt="Restyle the opening line"></a>
-<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Perfomance-Studio-Engine.md"><img width="31%" src="media/demo-collage-faceguard.gif" alt="Keep a face clear of overlays"></a>
+<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Performance-Studio-Engine.md"><img width="31%" src="media/demo-neural-erase.gif" alt="Erase text in motion"></a>
+<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Performance-Studio-Engine.md"><img width="31%" src="media/demo-hook-plate-look.gif" alt="Restyle the opening line"></a>
+<a href="https://github.com/edwin0912-00/studio-projects/blob/main/Performance-Studio-Engine.md"><img width="31%" src="media/demo-collage-faceguard.gif" alt="Keep a face clear of overlays"></a>
 
-Replace a headline, localize a voiceover or prepare several edits at once. [See the editor and batch queue](https://github.com/edwin0912-00/studio-projects/blob/main/Perfomance-Studio-Engine.md).
+Replace a headline, localize a voiceover or prepare several edits at once. [See the editor and batch queue](https://github.com/edwin0912-00/studio-projects/blob/main/Performance-Studio-Engine.md).
 
 ### Project directory
 
